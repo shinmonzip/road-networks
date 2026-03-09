@@ -1,0 +1,29 @@
+{
+  "dataset": "roadNet-TX",
+  "source": "https://snap.stanford.edu/data/roadNet-TX.html",
+  "graph_type_modeled": "undirected, unweighted, static",
+  "header_nodes": 1379917,
+  "header_edges_directed_lines": 3843320,
+  "nodes_modeled": 1379917,
+  "edges_modeled_undirected": 1921660,
+  "density": 2.018370688740205e-06,
+  "average_degree": 2.785182007323629,
+  "degree_max": 12,
+  "degree_min": 1,
+  "power_law_fit": {
+    "gamma": 4.662354601094297,
+    "xmin": 3,
+    "ks": 0.4871255845646988,
+    "n_tail": 1013196
+  },
+  "clustering": {
+    "avg_clustering_estimate": 0.056133333333333375,
+    "sample_size": 1500,
+    "sample_seed": 42
+  },
+  "notes": [
+    "Undirected modeling done by canonicalizing each edge as (min(u,v), max(u,v)) and dropping duplicates.",
+    "Clustering is estimated on a random sample due to graph size.",
+    "Power-law fit is exploratory (MLE + KS, continuous approximation)."
+  ]
+}

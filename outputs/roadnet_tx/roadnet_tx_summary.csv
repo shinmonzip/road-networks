@@ -1,0 +1,12 @@
+metric,value
+dataset,roadNet-TX
+graph_type_modeled,"undirected, unweighted, static"
+nodes_modeled,1379917
+edges_modeled_undirected,1921660
+density,2.01837068874e-06
+average_degree,2.78518200732
+avg_clustering_estimate,0.0561333333333
+power_law_gamma,4.66235460109
+power_law_xmin,3
+power_law_ks,0.487125584565
+power_law_n_tail,1013196
